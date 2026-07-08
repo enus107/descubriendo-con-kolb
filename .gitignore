@@ -1,0 +1,23 @@
+# Archivos del sistema operativo
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Node (por si se agrega build en el futuro)
+node_modules/
+npm-debug.log*
+
+# Editores
+*.swp
+*.swo
+*~
